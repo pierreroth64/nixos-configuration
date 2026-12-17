@@ -30,6 +30,7 @@ in
       rustc
       rust-analyzer
       rustfmt
+      rust-rover
     ];
   };
 }
